@@ -1,0 +1,112 @@
+{
+  "schedule": {
+    "seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "projected_total_seconds": 10707.47657184427,
+    "launch_allowed": true,
+    "training_seconds": 7583.518411045719,
+    "OPT_seconds_upper_bound_on_decision_count": 1166.8217269784996,
+    "CIFAR_GPU_seconds": 1855.796264319797,
+    "CPU_last_seed_seconds": 1633.6298742003855,
+    "diagnostic_critical_path_seconds": 3022.6179912982966,
+    "preparation_seconds": 64.39416950001032,
+    "timing_sources": [
+      "mixed_schedule.json",
+      "mixed_controls_uncontended_timing.json",
+      "completion_preparation_reuse_timing.json",
+      "../plan_audit/transformer_completion_timing.json",
+      "../plan_audit/transformer_completion_plan.json"
+    ],
+    "protocol": "CPU-only diagnostics of already-gated models overlap GPU training of other seeds; no diagnostic for an ungated model. GPU runs serialized. Reuse matching old CIFAR budget arrays; at most four new test decisions for each of seeds0..2. Native OPT W5 reserves three distinct unknown assignments.",
+    "uncertainty": "Point projection under the user approximate three-hour target; not a guarantee or confidence bound. 10% slower throughput would increase elapsed time proportionally; actual phase wall time is logged.",
+    "preflight_measured_seconds": 52.01679560000048
+  },
+  "training": {
+    "0": 0.07402410000213422,
+    "1": 0.0690171999958693,
+    "2": 0.07665170000109356,
+    "3": 3360.753382799994,
+    "4": 4384.586502699996
+  },
+  "CPU": {
+    "0": {
+      "seed": 0,
+      "seconds": 1442.9988741999987,
+      "threads": 2,
+      "counts": {
+        "measured": 444,
+        "zero": 0,
+        "pruning_reuse": 132,
+        "cached": 147
+      },
+      "precision": "CPU float64, 6/8-bit scalar interventions only",
+      "dead_zone_policy": "No CPU forward; main process reuses GPU FP32 pruning delta with explicit provenance."
+    },
+    "1": {
+      "seed": 1,
+      "seconds": 1318.4390294999976,
+      "threads": 2,
+      "counts": {
+        "measured": 405,
+        "zero": 0,
+        "pruning_reuse": 171,
+        "cached": 129
+      },
+      "precision": "CPU float64, 6/8-bit scalar interventions only",
+      "dead_zone_policy": "No CPU forward; main process reuses GPU FP32 pruning delta with explicit provenance."
+    },
+    "2": {
+      "seed": 2,
+      "seconds": 1152.2974725000022,
+      "threads": 2,
+      "counts": {
+        "measured": 471,
+        "zero": 0,
+        "pruning_reuse": 105,
+        "cached": 144
+      },
+      "precision": "CPU float64, 6/8-bit scalar interventions only",
+      "dead_zone_policy": "No CPU forward; main process reuses GPU FP32 pruning delta with explicit provenance."
+    },
+    "3": {
+      "seed": 3,
+      "seconds": 1385.763855600002,
+      "threads": 2,
+      "counts": {
+        "measured": 438,
+        "zero": 0,
+        "pruning_reuse": 138,
+        "cached": 0
+      },
+      "precision": "CPU float64, 6/8-bit scalar interventions only",
+      "dead_zone_policy": "No CPU forward; main process reuses GPU FP32 pruning delta with explicit provenance."
+    },
+    "4": {
+      "seed": 4,
+      "seconds": 1592.4912016999879,
+      "threads": 2,
+      "counts": {
+        "measured": 483,
+        "zero": 0,
+        "pruning_reuse": 93,
+        "cached": 0
+      },
+      "precision": "CPU float64, 6/8-bit scalar interventions only",
+      "dead_zone_policy": "No CPU forward; main process reuses GPU FP32 pruning delta with explicit provenance."
+    }
+  },
+  "GPU_diagnostics": {
+    "0": 350.52014139998937,
+    "1": 332.1161044000037,
+    "2": 347.69778179998684,
+    "3": 456.4161213000043,
+    "4": 443.63265729999694
+  },
+  "OPT_seconds": 1186.529155199998,
+  "phase1_wall_seconds": 10973.067976499995
+}

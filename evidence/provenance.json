@@ -1,0 +1,77 @@
+[
+  {
+    "source": "outputs/resnet18_cifar10_p0_p1.json",
+    "packaged": "evidence/cifar.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/transformer_checks.json",
+    "packaged": "evidence/opt.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/transformer_p0_items.json",
+    "packaged": "evidence/opt_items.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/transformer_completion.json",
+    "packaged": "evidence/opt_completion.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/transformer_completion_correlations.json",
+    "packaged": "evidence/opt_channels.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/revision/summary.json",
+    "packaged": "evidence/small_cnn.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "outputs/plan_audit_results.json",
+    "packaged": "evidence/synthetic.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "outputs/additional_experiment_results.json",
+    "packaged": "evidence/additional.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/theory_checks.json",
+    "packaged": "evidence/theory.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/p0_p1/completion_actual_timing.json",
+    "packaged": "evidence/compute_timing.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/p0_p1/completion_validation.json",
+    "packaged": "evidence/completion_validation.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/plan_audit/validation.json",
+    "packaged": "evidence/small_cnn_validation.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/exp1_results.json",
+    "packaged": "evidence/pilot_1.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/exp2_results.json",
+    "packaged": "evidence/pilot_2.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  },
+  {
+    "source": "work/exp3_results.json",
+    "packaged": "evidence/pilot_3.json",
+    "transformation": "Only external filesystem reference strings are redacted; numerical values unchanged."
+  }
+]

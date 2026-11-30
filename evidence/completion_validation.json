@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "CIFAR_seeds": 5,
+  "scalar_items_per_seed": 96,
+  "coupled_channels_per_seed": 96,
+  "CIFAR_decisions": 80,
+  "OPT_W5_decisions": 24,
+  "OPT_30percent_decisions": 24,
+  "writes": false
+}

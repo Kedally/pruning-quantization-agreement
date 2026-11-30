@@ -1,0 +1,991 @@
+{
+  "scope": "CIFAR: 5 seeds, 96 scalar coordinates and 96 coupled channels per seed. OPT: 1 checkpoint, 3 fixed calibration draws; 24 matrices, 132 channels.",
+  "bit_sweep": [
+    {
+      "model": "CIFAR",
+      "bit": 2,
+      "estimate": 0.9843132274392488,
+      "ci95": [
+        0.9513031173134509,
+        1.0
+      ],
+      "unit": "5 model clusters and nested items"
+    },
+    {
+      "model": "CIFAR",
+      "bit": 3,
+      "estimate": 0.8198732535743807,
+      "ci95": [
+        0.7203416934858662,
+        0.9073583644146568
+      ],
+      "unit": "5 model clusters and nested items"
+    },
+    {
+      "model": "CIFAR",
+      "bit": 4,
+      "estimate": 0.3083021166444954,
+      "ci95": [
+        0.19717605756750012,
+        0.41620848641988417
+      ],
+      "unit": "5 model clusters and nested items"
+    },
+    {
+      "model": "CIFAR",
+      "bit": 6,
+      "estimate": 0.005134598201764889,
+      "ci95": [
+        -0.11264031329470858,
+        0.1238879742591942
+      ],
+      "unit": "5 model clusters and nested items"
+    },
+    {
+      "model": "CIFAR",
+      "bit": 8,
+      "estimate": 0.0825256166189066,
+      "ci95": [
+        -0.009167322610004257,
+        0.17301215491735447
+      ],
+      "unit": "5 model clusters and nested items"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "magnitude",
+      "estimate": -0.19565217391304346,
+      "ci95": [
+        -0.4778283324551535,
+        0.0925713301996948
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "magnitude",
+      "estimate": 0.09178743961352658,
+      "ci95": [
+        -0.1832483500318066,
+        0.37195088362403544
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "magnitude",
+      "estimate": 0.13043478260869565,
+      "ci95": [
+        -0.1583011583011583,
+        0.40517110266159706
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "magnitude",
+      "estimate": 0.178743961352657,
+      "ci95": [
+        -0.16415807705305846,
+        0.4852638352638355
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "magnitude",
+      "estimate": -0.17632850241545894,
+      "ci95": [
+        -0.4268127705627705,
+        0.08522191494060825
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "reconstruction_OBD",
+      "estimate": 0.49275362318840576,
+      "ci95": [
+        0.2686506605549034,
+        0.6843468077723803
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "reconstruction_OBD",
+      "estimate": 0.24879227053140096,
+      "ci95": [
+        -0.05914526883245849,
+        0.5139949109414758
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "reconstruction_OBD",
+      "estimate": 0.012077294685990338,
+      "ci95": [
+        -0.31311101976501216,
+        0.34351242529710546
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "reconstruction_OBD",
+      "estimate": -0.19082125603864733,
+      "ci95": [
+        -0.46415094339622637,
+        0.10268126393077232
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "reconstruction_OBD",
+      "estimate": -0.2801932367149758,
+      "ci95": [
+        -0.5263239418248222,
+        0.007547679607941892
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.27053140096618356,
+      "ci95": [
+        -0.031693536121673,
+        0.5359030418250951
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.4275362318840579,
+      "ci95": [
+        0.16287499050656945,
+        0.6537467700258398
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.35748792270531404,
+      "ci95": [
+        0.08114005220746794,
+        0.5836526181353768
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.07729468599033816,
+      "ci95": [
+        -0.22638069159903904,
+        0.3484409394654088
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "HAWQ_loss_trace",
+      "estimate": -0.12318840579710144,
+      "ci95": [
+        -0.4368785286323309,
+        0.18744870798294594
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "P20_actual",
+      "estimate": 0.10869565217391304,
+      "ci95": [
+        -0.22522328258177315,
+        0.4242879927090455
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "P20_actual",
+      "estimate": 0.048309178743961345,
+      "ci95": [
+        -0.26342435327933106,
+        0.3613281028318488
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "P20_actual",
+      "estimate": 0.24637681159420288,
+      "ci95": [
+        -0.07226807043822252,
+        0.529559748427673
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "P20_actual",
+      "estimate": 0.07729468599033816,
+      "ci95": [
+        -0.2109915087057209,
+        0.36375158428390364
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "P20_actual",
+      "estimate": 0.09420289855072465,
+      "ci95": [
+        -0.21080802882141017,
+        0.40284833705886347
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "Wanda",
+      "estimate": 0.43478260869565216,
+      "ci95": [
+        0.1690808951584814,
+        0.6548223829766078
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "Wanda",
+      "estimate": 0.214975845410628,
+      "ci95": [
+        -0.1077733917704312,
+        0.49940825883354634
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "Wanda",
+      "estimate": 0.021739130434782608,
+      "ci95": [
+        -0.30245414443887725,
+        0.358495348781596
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "Wanda",
+      "estimate": -0.19082125603864733,
+      "ci95": [
+        -0.44995537897020355,
+        0.1102872834811999
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "Wanda",
+      "estimate": -0.2028985507246377,
+      "ci95": [
+        -0.44284873343207615,
+        0.04513000057395403
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 2,
+      "method": "AWQ_style",
+      "estimate": 0.4275362318840579,
+      "ci95": [
+        0.16396857108778629,
+        0.6528628174209109
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 3,
+      "method": "AWQ_style",
+      "estimate": 0.20772946859903382,
+      "ci95": [
+        -0.13638965995836225,
+        0.5019309474050854
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 4,
+      "method": "AWQ_style",
+      "estimate": 0.014492753623188406,
+      "ci95": [
+        -0.3185195355037363,
+        0.3763300783500406
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 6,
+      "method": "AWQ_style",
+      "estimate": -0.17391304347826086,
+      "ci95": [
+        -0.4311644607364451,
+        0.1272900763358781
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    },
+    {
+      "model": "OPT",
+      "bit": 8,
+      "method": "AWQ_style",
+      "estimate": -0.20048309178743962,
+      "ci95": [
+        -0.4431680227302079,
+        0.07073426573426583
+      ],
+      "unit": "24 matrix items; mean of 3 fixed calibration draws"
+    }
+  ],
+  "normalization": [
+    {
+      "field": "raw_magnitude_global_ranks",
+      "alpha": 0.125,
+      "mean_tau_b": 0.6843859649122808
+    },
+    {
+      "field": "raw_magnitude_global_ranks",
+      "alpha": 1.0,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "raw_magnitude_global_ranks",
+      "alpha": 8.0,
+      "mean_tau_b": 0.48570175438596497
+    },
+    {
+      "field": "recomputed_OBD_ranks",
+      "alpha": 0.125,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "recomputed_OBD_ranks",
+      "alpha": 1.0,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "recomputed_OBD_ranks",
+      "alpha": 8.0,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "within_layer_percentile_magnitude_ranks",
+      "alpha": 0.125,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "within_layer_percentile_magnitude_ranks",
+      "alpha": 1.0,
+      "mean_tau_b": 1.0
+    },
+    {
+      "field": "within_layer_percentile_magnitude_ranks",
+      "alpha": 8.0,
+      "mean_tau_b": 1.0
+    }
+  ],
+  "paired_granularity": [
+    {
+      "seed": 0,
+      "tau": [
+        0.12587719298245614,
+        -0.04956140350877193
+      ],
+      "shift": -0.17543859649122806,
+      "paired_item_ci95": [
+        -0.3854246289179565,
+        0.04716968301639443
+      ],
+      "strata": 8,
+      "items": 96,
+      "B": 3000
+    },
+    {
+      "seed": 1,
+      "tau": [
+        0.052192982456140354,
+        0.004824561403508772
+      ],
+      "shift": -0.04736842105263158,
+      "paired_item_ci95": [
+        -0.3037011875427001,
+        0.22356007114126664
+      ],
+      "strata": 8,
+      "items": 96,
+      "B": 3000
+    },
+    {
+      "seed": 2,
+      "tau": [
+        0.16710526315789473,
+        -0.20087719298245615
+      ],
+      "shift": -0.36798245614035086,
+      "paired_item_ci95": [
+        -0.5874123809803691,
+        -0.15152103985625184
+      ],
+      "strata": 8,
+      "items": 96,
+      "B": 3000
+    },
+    {
+      "seed": 3,
+      "tau": [
+        0.23640350877192984,
+        -0.060526315789473685
+      ],
+      "shift": -0.29692982456140354,
+      "paired_item_ci95": [
+        -0.5496027725558084,
+        -0.02394041679925871
+      ],
+      "strata": 8,
+      "items": 96,
+      "B": 3000
+    },
+    {
+      "seed": 4,
+      "tau": [
+        0.193859649122807,
+        0.02631578947368421
+      ],
+      "shift": -0.1675438596491228,
+      "paired_item_ci95": [
+        -0.413917501087097,
+        0.09272413532372714
+      ],
+      "strata": 8,
+      "items": 96,
+      "B": 3000
+    }
+  ],
+  "uniform_regret": [
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "native_joint_calibration",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "additive_Q",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "magnitude",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "reconstruction_OBD",
+      "estimate": 1.44466199770286,
+      "ci95": [
+        1.1628802460881922,
+        1.7264437493175282
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        1.8263931162379563,
+        0.9980469747668441,
+        1.7544055826956562,
+        1.4706213487204156,
+        1.1738429660934284
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "P20_actual",
+      "estimate": 8.495970221073158,
+      "ci95": [
+        2.809759477453049,
+        14.763511022684735
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        20.24271236372289,
+        1.715227659578466,
+        7.677099370667483,
+        1.4706213487204156,
+        11.374190362676538
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "P20_absolute",
+      "estimate": 2.7715800908729564,
+      "ci95": [
+        0.940544368551299,
+        5.336816868895672
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        1.8263931162379563,
+        0.0,
+        7.677099370667483,
+        1.4706213487204156,
+        2.883786618738927
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "P20_rank",
+      "estimate": 0.7285022579161377,
+      "ci95": [
+        0.19960939495336882,
+        1.2573951208789065
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.9980469747668441,
+        0.0,
+        1.4706213487204156,
+        1.1738429660934284
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 3,
+      "method": "uniform",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "native_joint_calibration",
+      "estimate": -0.00595764710924041,
+      "ci95": [
+        -0.013497574752705493,
+        0.002723671698580471
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.008753326776517356,
+        -0.0011446964819240846,
+        -0.011496925354725629,
+        -0.018282083975625918,
+        -0.007617856510443777
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "additive_Q",
+      "estimate": -0.003348453899471643,
+      "ci95": [
+        -0.012183013548640664,
+        0.005611411990345766
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.008753326776517356,
+        -0.0011446964819240846,
+        -0.011916367256634669,
+        -0.018282083975625918,
+        0.005847551440309101
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "magnitude",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "reconstruction_OBD",
+      "estimate": -0.015880614752819898,
+      "ci95": [
+        -0.020344785161872974,
+        -0.010429646182477464
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        -0.0063446574244886145,
+        -0.01955144544620732,
+        -0.013562813192714157,
+        -0.022676877216260827,
+        -0.017267280484428577
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "P20_actual",
+      "estimate": 6.286221776336869,
+      "ci95": [
+        1.0467141012461763,
+        12.543165762283124
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        16.558467453990172,
+        1.8205614013201505,
+        0.011653576928920828,
+        1.5752727656251126,
+        11.46515368381999
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "P20_absolute",
+      "estimate": 0.0027576519096105534,
+      "ci95": [
+        -0.002746226085724278,
+        0.00770091864412138
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        -0.0063446574244886145,
+        0.0,
+        0.011653576928920828,
+        0.0034135269226988063,
+        0.005065813120921747
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "P20_rank",
+      "estimate": -0.011899120629379345,
+      "ci95": [
+        -0.020344785161872974,
+        -0.0034534560968857153
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        -0.01955144544620732,
+        0.0,
+        -0.022676877216260827,
+        -0.017267280484428577
+      ]
+    },
+    {
+      "model": "CIFAR",
+      "cap": 4,
+      "method": "uniform",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "5 model clusters",
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "magnitude",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "reconstruction_OBD",
+      "estimate": 3.298788475119845,
+      "ci95": [
+        3.2670556456885587,
+        3.330362369567289
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.05420387311376638,
+      "ci95": [
+        0.05002370922386416,
+        0.05853057653375321
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "P20_actual",
+      "estimate": 2.097498388380989,
+      "ci95": [
+        2.064377801915098,
+        2.1308703038645764
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "Wanda",
+      "estimate": 0.4995523352550802,
+      "ci95": [
+        0.48799962558495813,
+        0.5112462197524145
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "AWQ_style",
+      "estimate": 3.2328844501413836,
+      "ci95": [
+        3.1887514144739497,
+        3.2758888048777486
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "native_quantization",
+      "estimate": 0.1753883916640289,
+      "ci95": [
+        0.16675052024483789,
+        0.1842012786129243
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 4,
+      "method": "uniform",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "magnitude",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "reconstruction_OBD",
+      "estimate": 0.2739201579259531,
+      "ci95": [
+        0.26878062355550186,
+        0.2792521361198578
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "HAWQ_loss_trace",
+      "estimate": 0.01081860288380515,
+      "ci95": [
+        0.009527645494294613,
+        0.012039618410389016
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "P20_actual",
+      "estimate": 0.217213959749108,
+      "ci95": [
+        0.21272077072300097,
+        0.22166451437248963
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "Wanda",
+      "estimate": 0.07236637287870222,
+      "ci95": [
+        0.06876936407887502,
+        0.07592518365181457
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "AWQ_style",
+      "estimate": 0.08919263714037086,
+      "ci95": [
+        0.08483681624103423,
+        0.09339115626028573
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "native_quantization",
+      "estimate": -0.02022248122627709,
+      "ci95": [
+        -0.02393894327716538,
+        -0.01654802221825866
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    },
+    {
+      "model": "OPT",
+      "cap": 5,
+      "method": "uniform",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit": "paired circular text blocks, length 8; mean of 3 fixed draws",
+      "B": 3000
+    }
+  ]
+}

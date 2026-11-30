@@ -1,0 +1,56 @@
+{
+  "cnn_*.json": 20,
+  "fixed_*.json": 20,
+  "budget_*.json": 20,
+  "quantizer_*.json": 20,
+  "float64_Taylor_diagnostics": [
+    {
+      "action": "P",
+      "first_order_MAE": 0.007496712146090399,
+      "first_plus_second_MAE": 0.01964103662840645,
+      "median_first_order_absolute_share": 0.8139192281319831,
+      "n_scalar_actions": 640
+    },
+    {
+      "action": "q2",
+      "first_order_MAE": 0.006722312269794778,
+      "first_plus_second_MAE": 0.01008756313729665,
+      "median_first_order_absolute_share": 0.8243469971432662,
+      "n_scalar_actions": 640
+    },
+    {
+      "action": "q3",
+      "first_order_MAE": 0.0010091177118951365,
+      "first_plus_second_MAE": 0.0006895049588918888,
+      "median_first_order_absolute_share": 0.9228138913759656,
+      "n_scalar_actions": 640
+    },
+    {
+      "action": "q4",
+      "first_order_MAE": 0.00023909884014901007,
+      "first_plus_second_MAE": 0.00012753770609299987,
+      "median_first_order_absolute_share": 0.9615794867482433,
+      "n_scalar_actions": 640
+    },
+    {
+      "action": "q6",
+      "first_order_MAE": 1.0703410058942618e-05,
+      "first_plus_second_MAE": 7.939040347808173e-06,
+      "median_first_order_absolute_share": 0.9918181047312064,
+      "n_scalar_actions": 640
+    },
+    {
+      "action": "q8",
+      "first_order_MAE": 1.0649579425392075e-06,
+      "first_plus_second_MAE": 8.522855543489134e-07,
+      "median_first_order_absolute_share": 0.9980098019489134,
+      "n_scalar_actions": 640
+    }
+  ],
+  "validated_packets": 280,
+  "transformer_cal_draws": 3,
+  "transformer_test_blocks": 1123,
+  "actual_ImageNet_results": 0,
+  "ImageNet_status": "Unavailable data, explicitly unrun; user confirmed dataset not downloaded.",
+  "status": "All executed-evidence consistency checks passed. Unrun data dependency retained."
+}

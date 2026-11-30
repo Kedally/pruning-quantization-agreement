@@ -1,0 +1,608 @@
+{
+  "native_execution": [
+    {
+      "dataset": "fashion",
+      "arch": "plain",
+      "accuracy": {
+        "FP32": 0.8927,
+        "native_INT8": 0.8939,
+        "physical_pruning_FP32": 0.8734
+      },
+      "timing": [
+        {
+          "batch_size": 1,
+          "median_ms": {
+            "FP32": 0.25519000000000003,
+            "native_INT8": 0.474545,
+            "physical_pruning_FP32": 0.23036
+          },
+          "p90_ms": {
+            "FP32": 0.34414700000000004,
+            "native_INT8": 0.5595320000000001,
+            "physical_pruning_FP32": 0.291078
+          },
+          "INT8_speedup_vs_FP32": 0.5377572200739656
+        },
+        {
+          "batch_size": 64,
+          "median_ms": {
+            "FP32": 2.635415,
+            "native_INT8": 2.3754,
+            "physical_pruning_FP32": 2.5655799999999997
+          },
+          "p90_ms": {
+            "FP32": 2.834642,
+            "native_INT8": 2.511708,
+            "physical_pruning_FP32": 2.710085
+          },
+          "INT8_speedup_vs_FP32": 1.1094615643681065
+        }
+      ],
+      "serialized_state_bytes": {
+        "FP32": 24359,
+        "native_INT8": 15219,
+        "physical_pruning_FP32": 23573
+      }
+    },
+    {
+      "dataset": "fashion",
+      "arch": "residual",
+      "accuracy": {
+        "FP32": 0.8941,
+        "native_INT8": 0.8928,
+        "physical_pruning_FP32": 0.8639
+      },
+      "timing": [
+        {
+          "batch_size": 1,
+          "median_ms": {
+            "FP32": 0.25643499999999997,
+            "native_INT8": 0.489305,
+            "physical_pruning_FP32": 0.22339
+          },
+          "p90_ms": {
+            "FP32": 0.31089700000000003,
+            "native_INT8": 0.57987,
+            "physical_pruning_FP32": 0.268011
+          },
+          "INT8_speedup_vs_FP32": 0.5240800727562562
+        },
+        {
+          "batch_size": 64,
+          "median_ms": {
+            "FP32": 2.816295,
+            "native_INT8": 2.46819,
+            "physical_pruning_FP32": 2.7028600000000003
+          },
+          "p90_ms": {
+            "FP32": 2.943273,
+            "native_INT8": 2.5651260000000002,
+            "physical_pruning_FP32": 2.822379
+          },
+          "INT8_speedup_vs_FP32": 1.1410365490501138
+        }
+      ],
+      "serialized_state_bytes": {
+        "FP32": 24401,
+        "native_INT8": 15869,
+        "physical_pruning_FP32": 23615
+      }
+    },
+    {
+      "dataset": "mnist",
+      "arch": "plain",
+      "accuracy": {
+        "FP32": 0.9868,
+        "native_INT8": 0.9864,
+        "physical_pruning_FP32": 0.9552
+      },
+      "timing": [
+        {
+          "batch_size": 1,
+          "median_ms": {
+            "FP32": 0.243435,
+            "native_INT8": 0.44727000000000006,
+            "physical_pruning_FP32": 0.210065
+          },
+          "p90_ms": {
+            "FP32": 0.36337700000000006,
+            "native_INT8": 0.575972,
+            "physical_pruning_FP32": 0.24271300000000004
+          },
+          "INT8_speedup_vs_FP32": 0.5442685626131867
+        },
+        {
+          "batch_size": 64,
+          "median_ms": {
+            "FP32": 2.5189200000000005,
+            "native_INT8": 2.3906850000000004,
+            "physical_pruning_FP32": 2.3983299999999996
+          },
+          "p90_ms": {
+            "FP32": 2.570111,
+            "native_INT8": 2.541479,
+            "physical_pruning_FP32": 2.483477
+          },
+          "INT8_speedup_vs_FP32": 1.0536394380690053
+        }
+      ],
+      "serialized_state_bytes": {
+        "FP32": 24267,
+        "native_INT8": 15151,
+        "physical_pruning_FP32": 23545
+      }
+    },
+    {
+      "dataset": "mnist",
+      "arch": "residual",
+      "accuracy": {
+        "FP32": 0.9873,
+        "native_INT8": 0.9872,
+        "physical_pruning_FP32": 0.9592
+      },
+      "timing": [
+        {
+          "batch_size": 1,
+          "median_ms": {
+            "FP32": 0.268085,
+            "native_INT8": 0.50312,
+            "physical_pruning_FP32": 0.233975
+          },
+          "p90_ms": {
+            "FP32": 0.31321099999999996,
+            "native_INT8": 0.532163,
+            "physical_pruning_FP32": 0.280938
+          },
+          "INT8_speedup_vs_FP32": 0.5328450469072985
+        },
+        {
+          "batch_size": 64,
+          "median_ms": {
+            "FP32": 2.562005,
+            "native_INT8": 2.488195,
+            "physical_pruning_FP32": 2.491145
+          },
+          "p90_ms": {
+            "FP32": 2.713097,
+            "native_INT8": 2.732432,
+            "physical_pruning_FP32": 2.623144
+          },
+          "INT8_speedup_vs_FP32": 1.0296640737562772
+        }
+      ],
+      "serialized_state_bytes": {
+        "FP32": 24373,
+        "native_INT8": 15797,
+        "physical_pruning_FP32": 23587
+      }
+    }
+  ],
+  "calibration_sampling": [
+    {
+      "dataset": "mnist",
+      "arch": "plain",
+      "calibration_n": 64,
+      "mean_distinct_configs_across5models_30draws_each": 7.0,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.9835,
+          0.9853
+        ],
+        [
+          0.9835,
+          0.9885
+        ],
+        [
+          0.98574,
+          0.9872
+        ],
+        [
+          0.9843500000000001,
+          0.9889
+        ],
+        [
+          0.98382,
+          0.9863
+        ]
+      ]
+    },
+    {
+      "dataset": "mnist",
+      "arch": "plain",
+      "calibration_n": 256,
+      "mean_distinct_configs_across5models_30draws_each": 4.8,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.9839,
+          0.9857
+        ],
+        [
+          0.9883,
+          0.9885
+        ],
+        [
+          0.9863,
+          0.9872
+        ],
+        [
+          0.98729,
+          0.9889
+        ],
+        [
+          0.98489,
+          0.9863
+        ]
+      ]
+    },
+    {
+      "dataset": "mnist",
+      "arch": "plain",
+      "calibration_n": 1024,
+      "mean_distinct_configs_across5models_30draws_each": 2.2,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.9853,
+          0.9853
+        ],
+        [
+          0.9885,
+          0.9885
+        ],
+        [
+          0.9863,
+          0.9872
+        ],
+        [
+          0.9877,
+          0.9889
+        ],
+        [
+          0.9851,
+          0.9863
+        ]
+      ]
+    },
+    {
+      "dataset": "mnist",
+      "arch": "residual",
+      "calibration_n": 64,
+      "mean_distinct_configs_across5models_30draws_each": 6.0,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.9751,
+          0.9869
+        ],
+        [
+          0.982,
+          0.986
+        ],
+        [
+          0.9831,
+          0.9856
+        ],
+        [
+          0.9837,
+          0.9868
+        ],
+        [
+          0.9847,
+          0.987
+        ]
+      ]
+    },
+    {
+      "dataset": "mnist",
+      "arch": "residual",
+      "calibration_n": 256,
+      "mean_distinct_configs_across5models_30draws_each": 4.2,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.98473,
+          0.9869
+        ],
+        [
+          0.9821,
+          0.986
+        ],
+        [
+          0.9841,
+          0.9856
+        ],
+        [
+          0.9837,
+          0.9868
+        ],
+        [
+          0.9858,
+          0.987
+        ]
+      ]
+    },
+    {
+      "dataset": "mnist",
+      "arch": "residual",
+      "calibration_n": 1024,
+      "mean_distinct_configs_across5models_30draws_each": 1.6,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.9867,
+          0.9869
+        ],
+        [
+          0.986,
+          0.986
+        ],
+        [
+          0.9843,
+          0.9856
+        ],
+        [
+          0.9868,
+          0.9868
+        ],
+        [
+          0.9867,
+          0.987
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "plain",
+      "calibration_n": 64,
+      "mean_distinct_configs_across5models_30draws_each": 6.4,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.877,
+          0.8848
+        ],
+        [
+          0.8795999999999999,
+          0.8912
+        ],
+        [
+          0.8768,
+          0.8891
+        ],
+        [
+          0.8735900000000001,
+          0.8925
+        ],
+        [
+          0.8779,
+          0.8886
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "plain",
+      "calibration_n": 256,
+      "mean_distinct_configs_across5models_30draws_each": 3.6,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.88426,
+          0.8848
+        ],
+        [
+          0.8842,
+          0.8912
+        ],
+        [
+          0.88778,
+          0.8891
+        ],
+        [
+          0.89176,
+          0.8925
+        ],
+        [
+          0.8853300000000001,
+          0.8886
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "plain",
+      "calibration_n": 1024,
+      "mean_distinct_configs_across5models_30draws_each": 1.8,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.8848,
+          0.8848
+        ],
+        [
+          0.8912,
+          0.8912
+        ],
+        [
+          0.889,
+          0.8891
+        ],
+        [
+          0.8925,
+          0.8925
+        ],
+        [
+          0.8857,
+          0.8868
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "residual",
+      "calibration_n": 64,
+      "mean_distinct_configs_across5models_30draws_each": 5.2,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.87965,
+          0.8858
+        ],
+        [
+          0.88966,
+          0.8904
+        ],
+        [
+          0.8767900000000001,
+          0.8883
+        ],
+        [
+          0.8794,
+          0.88621
+        ],
+        [
+          0.8784,
+          0.8825
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "residual",
+      "calibration_n": 256,
+      "mean_distinct_configs_across5models_30draws_each": 3.6,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.8816,
+          0.88581
+        ],
+        [
+          0.8901,
+          0.8904
+        ],
+        [
+          0.8863,
+          0.8883
+        ],
+        [
+          0.8861,
+          0.8872
+        ],
+        [
+          0.8784,
+          0.8825
+        ]
+      ]
+    },
+    {
+      "dataset": "fashion",
+      "arch": "residual",
+      "calibration_n": 1024,
+      "mean_distinct_configs_across5models_30draws_each": 2.0,
+      "per_model_test_accuracy_p10_p90": [
+        [
+          0.885,
+          0.885
+        ],
+        [
+          0.8901,
+          0.8904
+        ],
+        [
+          0.8883,
+          0.8883
+        ],
+        [
+          0.8861,
+          0.8872
+        ],
+        [
+          0.8825,
+          0.8825
+        ]
+      ]
+    }
+  ],
+  "transformer": {
+    "model": "facebook/opt-125m",
+    "model_revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+    "baseline_test": {
+      "nll": 3.902163437616581,
+      "ppl": 49.509443918846166,
+      "blocks": 1123
+    },
+    "global_quantization": [
+      {
+        "label": "MLP_W8_tensor",
+        "nll": 3.924325451294652,
+        "ppl": 50.61892161200079,
+        "blocks": 1123
+      },
+      {
+        "label": "MLP_W4_tensor",
+        "nll": 9.11491960175634,
+        "ppl": 9089.903779085238,
+        "blocks": 1123
+      },
+      {
+        "label": "MLP_W4_channel",
+        "nll": 4.230617266516545,
+        "ppl": 68.75966211432062,
+        "blocks": 1123
+      }
+    ],
+    "selected": [
+      {
+        "method": "joint_calibration_optimum",
+        "high8_blocks": [
+          0,
+          1,
+          2
+        ],
+        "nll": 8.132193605706613,
+        "ppl": 3402.254590543978,
+        "blocks": 1123
+      },
+      {
+        "method": "pruning_reuse",
+        "high8_blocks": [
+          0,
+          6,
+          11
+        ],
+        "nll": 8.873000632410907,
+        "ppl": 7136.663380198796,
+        "blocks": 1123
+      },
+      {
+        "method": "quantization_benefit",
+        "high8_blocks": [
+          1,
+          2,
+          4
+        ],
+        "nll": 8.646835041385831,
+        "ppl": 5692.102924676841,
+        "blocks": 1123
+      }
+    ],
+    "tensor_rho_P_Q4": 0.3,
+    "channel_rho_P_Q4": 0.9911242603550295,
+    "protocol": {
+      "context": 256,
+      "stride": 256,
+      "tokenizer_add_special_tokens": false,
+      "targets_per_block": 255,
+      "ranking_cal_blocks": 4,
+      "allocation_cal_blocks": 4,
+      "test": "all complete official test blocks",
+      "precision": "FP32;TF32 off",
+      "pruning_channel_bias": "zeroed for pruning,FP retained for quantization; operator support differs and is explicit",
+      "scope": "one pretrained model, no training-seed replication; only MLP weights quantized; otherweights andbiasesFP; equal-size bit assignments"
+    }
+  },
+  "transformer_same_channel_control": {
+    "rho_tensor": 0.9911242603550295,
+    "rho_channel": -0.047337278106508875,
+    "protocol": "same16coupledchannels, same1020calibrationtargets, sameFPcheckpoint; quantization mode only; biasesFP inbothQ, zeroed inP"
+  },
+  "transformer_cost_audit": {
+    "MLP_weight_elements": 56623104,
+    "tensor4_payload_and_FP32_scales_bytes": 28311648,
+    "mixed_9blocks4bit_3blocks8bit_payload_and_FP32_scales_bytes": 35389536,
+    "channel4_payload_and_FP32_scales_bytes": 28495872,
+    "scope": "analytical MLP payload+scales only; same unchanged FP tensors excluded; unlike CNN packets, these transformer bytes are not an actual serialized file"
+  }
+}

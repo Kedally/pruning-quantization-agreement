@@ -1,0 +1,33 @@
+{
+  "main_text_words": 4698,
+  "abstract_words": 149,
+  "complete_P0_P1_submission": true,
+  "missing": [],
+  "report_build_seconds": 25.01927260000957,
+  "phase1_wall_seconds": 10973.067976499995,
+  "export": "Markdown revised only; existing PDF/HTML exports predate this revision.",
+  "main_pdf_pages": 8,
+  "total_pdf_pages": 26,
+  "validation": [
+    "8-page main text; references and appendices included in 26-page PDF",
+    "4 figures in 300 DPI PNG and vector PDF",
+    "all HTML asset links resolve inside submission",
+    "no Windows absolute paths in text or PDF objects",
+    "native MathML equations; no external rendering dependency",
+    "five seeds and all requested completion controls pass read-only validation"
+  ],
+  "numerical_validation": {
+    "status": "pass",
+    "writes": false,
+    "packaged_evidence_numerically_unchanged": 15,
+    "bit_sweep_points": 35,
+    "paired_granularity_seeds": 5,
+    "rescaling_points": 9,
+    "decision_points_and_CIs": 32,
+    "retained_control_tables_source_manifest_verified": true
+  },
+  "visual_review": "All pages rendered and inspected; formula glyphs and Figure 4 ticks inspected at full resolution.",
+  "final_validation_seconds": 19.159998000002815,
+  "markdown_revision": "Clarify rescaling baseline, usability threshold and common-cap regret; remove duplicate sentence; explain negative held-out regret.",
+  "pdf_matches_current_markdown": false
+}
